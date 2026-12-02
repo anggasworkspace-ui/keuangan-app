@@ -1,6 +1,6 @@
 const CONFIG = {
   // URL Web App dari Apps Script (berakhiran /exec). Lihat Langkah A5 & B4.
-  API_URL: 'https://script.google.com/macros/s/GANTI_DENGAN_URL_KAMU/exec',
+  API_URL: 'https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycby6Q3BLn6mF55_w7nL0Az2AndXT4LD8jks-l9ZDD4AARqGPpvDrA_jlzGCPhi9HYKsb1Q/exec/exec',
 
   NAMA_APLIKASI: 'Catatan Keuangan',
 
